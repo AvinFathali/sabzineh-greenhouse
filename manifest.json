@@ -1,0 +1,40 @@
+ُُ
+{
+  "id": "./",
+  "name": "سبزینه؛ دستیار هوشمند گلخانه",
+  "short_name": "سبزینه",
+  "description": "دستیار مدیریت گلخانه، طراحی نقشه‌ی کشت، بررسی نیازهای گیاهان و راهنمای بیماری‌ها و آفات.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7F9F7",
+  "theme_color": "#2F855A",
+  "categories": [
+    "productivity",
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
