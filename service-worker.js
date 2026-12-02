@@ -158,4 +158,3 @@ self.addEventListener('fetch', (event) => {
     })()
   );
 });
-َُُُ
